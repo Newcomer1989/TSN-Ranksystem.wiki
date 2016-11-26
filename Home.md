@@ -1,0 +1,22 @@
+# TSN Ranksystem Wiki
+
+The official documentation how to install the Ranksystem you will find here (for [Linux](http://ts-n.net/ranksystem.php#install), for [Windows](http://ts-n.net/ranksystem.php#installwin))
+
+A documentation for the single parameter/functions you will find inside the webinterface of the Ranksystem.
+
+This Wiki is for answering the most frequently asked questions (FAQ).
+
+## FAQ
+
+### Automatically update function - What does this mean?
+The Ranksytem updates itself fully automatically. It checks for new versions and download this to the update folder inside the Ranksystem.
+After this it overwrites all files on the webserver with the new update. Then it stops and wait for a restart (via cron/task or manually).
+With the restart it take the new binaries and do the database (SQL) update.
+If the defined user (Webinterface - Other - Recipient (Update)) are due this process online on the TeamSpeak server, they get informed via text message.
+To check all was updated well, you should check the ranksystem.log file.
+Due the update process there will be also created a backup of the database. If something goes wrong, it is possible to restore this (a tutorial for that case will follow).
+
+### automatically update function - Why there is no option to disable it?
+We see much user of the Ranksystem are using an old version. A few of them are still on the early beta version. This versions are outdated for a long time. In most cases it is only for lazy reasons.
+With the automatically update we can be sure all of our "customer" are on the same ONE version. This reduces the support effort much.
+Also it is possible to fix much faster bugs, which increases also the security.
