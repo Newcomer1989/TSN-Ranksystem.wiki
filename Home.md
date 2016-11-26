@@ -16,7 +16,7 @@ If the defined user (Webinterface - Other - Recipient (Update)) are due this pro
 To check all was updated well, you should check the ranksystem.log file.
 Due the update process there will be also created a backup of the database. If something goes wrong, it is possible to restore this (a tutorial for that case will follow).
 
-### automatically update function - Why there is no option to disable it?
+### Automatically update function - Why is there no option to disable it?
 We see much user of the Ranksystem are using an old version. A few of them are still on the early beta version. This versions are outdated for a long time. In most cases it is only for lazy reasons.
 With the automatically update we can be sure all of our "customer" are on the same ONE version. This reduces the support effort much.
 Also it is possible to fix much faster bugs, which increases also the security.
