@@ -20,3 +20,8 @@ Due the update process there will be also created a backup of the database. If s
 We see much user of the Ranksystem are using an old version. A few of them are still on the early beta version. This versions are outdated for a long time. In most cases it is only for lazy reasons.
 With the automatically update we can be sure all of our "customer" are on the same ONE version. This reduces the support effort much.
 Also it is possible to fix much faster bugs, which increases also the security.
+
+### Multiple PHP versions - How to set the PHP version?
+There is a file `other/phpcommand.php`. Inside this you can define the place where your PHP is installed.
+Examples how to set the PHP are inside the files (for Linux and for Windows).
+This file will not be touched due an update, so you have to define it once a time.
