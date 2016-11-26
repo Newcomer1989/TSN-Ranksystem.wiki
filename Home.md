@@ -9,9 +9,14 @@ This Wiki is for answering the most frequently asked questions (FAQ).
 ## FAQ
 
 ### Automatically update function - What does this mean?
-The Ranksytem updates itself fully automatically. It checks for new versions and download this to the update folder inside the Ranksystem.
-After this it overwrites all files on the webserver with the new update. Then it stops and wait for a restart (via cron/task or manually).
-With the restart it take the new binaries and do the database (SQL) update.
+The Ranksytem updates itself fully automatic.
+
+1. It checks for new versions and download this to the update folder inside the Ranksystem.
+2. Before anything will done, it create a backup of the database. Be sure you have a backup of your webserver files.
+3. After this it overwrites all files on the webserver with the new version.
+4. Then it stops and wait for a restart (via cron/task or manually).
+5. With the restart it take the new binaries and do on first step the database (SQL) update.
+
 If the defined user (Webinterface - Other - Recipient (Update)) are due this process online on the TeamSpeak server, they get informed via text message.
 To check all was updated well, you should check the ranksystem.log file.
 Due the update process there will be also created a backup of the database. If something goes wrong, it is possible to restore this (a tutorial for that case will follow).
