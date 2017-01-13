@@ -61,6 +61,6 @@ This file will not be touched due an update, so you have to define it once a tim
 
   '  4.3.1. servergroup exception (servergroup IDs) and channel exception (channel IDs)
 
-  -  4.3.2. rank up definition (servergroup IDs)
+  \  4.3.2. rank up definition (servergroup IDs)
 
   -  4.3.3. boost (servergroup IDs)
