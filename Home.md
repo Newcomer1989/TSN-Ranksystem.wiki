@@ -49,9 +49,9 @@ This file will not be touched due an update, so you have to define it once a tim
 2. Copy the webfolder to the new environment (if changed, otherwise obsolete)
 3. Edit the other/dbconfig.php and correct the database connection details (if changed, otherwise obsolete)
 4. **Before** you start the Ranksystem Bot in your new environment, you have to edit the following things inside the Webinterface:
-4.1 TeamSpeak: update your TeamSpeak connection details
-4.2 Core: turn off the Client-database-ID reset
-4.3 Core: change all database-IDs, which are defined:
-4.3.1 servergroup exception (servergroup IDs) and channel exception (channel IDs)
-4.3.2 rank up definition (servergroup IDs)
-4.3.3 boost (servergroup IDs)
+  4.1 TeamSpeak: update your TeamSpeak connection details
+  4.2 Core: turn off the Client-database-ID reset
+  4.3 Core: change all database-IDs, which are defined:
+  4.3.1 servergroup exception (servergroup IDs) and channel exception (channel IDs)
+  4.3.2 rank up definition (servergroup IDs)
+  4.3.3 boost (servergroup IDs)
