@@ -43,3 +43,10 @@ Once you've done that, you can go to your homepage
 YourHp.de/tsn-ranksystem/install.php
 
 Here you will be guided through, should something else be wrong or missing know that the ranksystem will point to it, if everything runs correctly you are finished after that and you can use the ranksystem.
+
+**Hints:**
+***
+
+A cronjob is good for keep the bot alive:
+
+`*/10 * * * * sudo -u www-data php /path/to/your/ranksystem/worker.php check >/dev/null 2>&1`
