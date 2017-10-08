@@ -16,11 +16,13 @@
 ***
 download the latest release or the experimental version.
 
-the best way to do this is to go to your webspace folder via console and download with wget http/link dsa.
+the best way to do this: 
+
+Go to your webspace folder via console and download it with wget http/link.de .
 
 then you're untar or unzip the whole thing.
 
-Now, a new folder should be available with tsn-rank system to check with
+Now, a new folder should be available with tsn-ranksystem to check with
 
 `Is`
 
