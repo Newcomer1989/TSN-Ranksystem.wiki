@@ -29,7 +29,7 @@ Now, a new folder should be available with tsn-ranksystem to check with
 
 **if found:**
 
-`chown www-data: www-data tsn-ranksystem/* -Rf`
+`chown www-data:www-data tsn-ranksystem/* -Rf`
 
 now the following folders and files in the tsn-ranksystem folder need the following chmod' s
 
