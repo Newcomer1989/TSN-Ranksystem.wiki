@@ -1,7 +1,8 @@
+***
 **This are the requirements:**
 ***
 ![requirements](https://user-images.githubusercontent.com/18570683/30435167-65e67930-9969-11e7-99e7-d797c213ec7d.PNG)
-
+***
 **With these installed packages it should run smoothly on a Debian9(Stretch) system:**
 ***
 `apt-get install mariadb-server mariadb-client`
@@ -43,7 +44,7 @@ Once you've done that, you can go to your homepage
 YourHp.de/tsn-ranksystem/install.php
 
 Here you will be guided through, should something else be wrong or missing know that the ranksystem will point to it, if everything runs correctly you are finished after that and you can use the ranksystem.
-
+***
 **Hints:**
 ***
 
