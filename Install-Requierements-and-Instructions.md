@@ -37,9 +37,9 @@ Now, a new folder should be available with tsn-ranksystem, you can check it with
 
 **if found:**
 
-`chown www-data:www-data tsn-ranksystem/* -Rf`
+`chown www-data:www-data tsn-ranksystem/* -Rf` <- on lamp server's most time this is the standart webuser and should be set, if not the cronjob later may not work correctly.
 
-now the following folders and files in the tsn-ranksystem folder need the following chmod' s
+Now the following folders and files in the tsn-ranksystem folder need the following chmod' s
 
 change to the folder once and then (assuming it is the stable release)
 
