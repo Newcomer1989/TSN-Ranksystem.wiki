@@ -19,7 +19,15 @@ download the latest release or the experimental version.
 
 the best way to do this: 
 
-Go to your webspace folder via console and download it with wget http/link.de .
+Go to your webspace folder via ssh console
+
+Webspace folder is mostly:
+
+`/var/www/html`
+or
+`/var/www`
+
+then download it with wget http/link.de .
 
 then you're untar or unzip the whole thing.
 
