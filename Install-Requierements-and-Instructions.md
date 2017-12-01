@@ -31,7 +31,7 @@ then download it with wget http/link.de .
 
 then you're untar or unzip the whole thing.
 
-Now, a new folder should be available with tsn-ranksystem to check with
+Now, a new folder should be available with tsn-ranksystem, you can check it with
 
 `Is`
 
