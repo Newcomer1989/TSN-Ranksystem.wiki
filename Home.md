@@ -43,6 +43,11 @@ Examples how to set the PHP are inside the files (for Linux and for Windows).
 This file will not be touched due an update, so you have to define it once a time.
 
 
+### Bot is not starting - Windows ###
+
+Have a look on this [extra site](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/Bot-not-starting---Windows)
+
+
 ### Ranksystem deletes user (shown in log entry)?
 
 Example:
