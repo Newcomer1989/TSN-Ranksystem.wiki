@@ -43,6 +43,22 @@ Examples how to set the PHP are inside the files (for Linux and for Windows).
 This file will not be touched due an update, so you have to define it once a time.
 
 
+### Ranksystem deletes user (shown in log entry)?
+
+The Ranksystem do not touch (delete) any user on your TS3 server!
+
+The Ranksystem only synchronize the TS3 database with the Ranksystem database. That means user, which are deleted on the TS3 server, will also be deleted out of the Ranksystem database.
+
+The shown interval (webinterface/core) means only the interval how often the Ranksystem check "there are something to delete". This is **not** the interval after how much time an user gets deleted from the TS3 server. 
+
+If user were deleted from your TeamSpeak server, it was manually or by the TeamSpeak server himself.
+To change the time after which user should be deleted out of the TS3 server you have to edit the ts3server.ini (should be found in the root directory of your TS3 server installation).
+There you will find the option:
+`dbclientkeepdays=30`
+
+If I remember it right the default value are 30 days and TeamSpeak also ignore all values under 30.
+
+
 ### Changed TeamSpeak Host / Server - Mitigation old Ranksystem
 
 1. Export old Ranksystem database and import this on new database server (if changed, otherwise obsolete)
