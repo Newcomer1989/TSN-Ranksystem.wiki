@@ -45,6 +45,9 @@ This file will not be touched due an update, so you have to define it once a tim
 
 ### Ranksystem deletes user (shown in log entry)?
 
+Example:
+`2017-12-23 23:10:29.593098   NOTICE      2 clients were deleted out of the Ranksystem database, because they were no longer existing in the TeamSpeak database.`
+
 The Ranksystem do not touch (delete) any user on your TS3 server!
 
 The Ranksystem only synchronize the TS3 database with the Ranksystem database. That means user, which are deleted on the TS3 server, will also be deleted out of the Ranksystem database.
