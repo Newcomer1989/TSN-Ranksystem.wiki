@@ -1,6 +1,4 @@
-Hi,
-
-i had also problems on the beginning to push or make an pull request, so i thought i make a little tutorial because this question comes up.
+In the past i had also problems on the beginning to push or make an pull request, so i thought i make a little tutorial because this question comes up a lot.
 
 As far as i saw you can do it on the following way (if there is an easier way, feel free to show it):
 
@@ -47,9 +45,3 @@ Now you can edit things in the Folder where you saved it. The Desktop software w
 after your finish you can click on the button right on the top "Pull request"
 
 and hey :D you have made your first Github pull request! Congrats! :D 
-
-I hope that helps you guys :)
-
-regards
-
-Shad86
