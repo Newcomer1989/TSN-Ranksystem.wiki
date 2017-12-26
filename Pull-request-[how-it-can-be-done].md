@@ -42,7 +42,7 @@ Now you can edit things in the Folder where you saved it. The Desktop software w
 **Here you can see what happens if you do changes in that folder:**
 ![git05](https://cloud.githubusercontent.com/assets/18570683/23199042/01241950-f8cc-11e6-91d5-dc9f69ef30b3.png)
 
-after your finish, write some hints into the summary and description, so that it is clear what you have changed.
+after you're finish, write some hints into the summary and description, so that it is clear what you have changed.
 
 Now you can click on the button right on the top "Pull request"
-and hey :D you have made your first Github pull request! Congrats! :D 
+and hey, you have made your first Github pull request! Congrats! :D 
