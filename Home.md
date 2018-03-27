@@ -79,9 +79,11 @@ If I remember it right the default value are 30 days and TeamSpeak also ignore a
 
   4.1. TeamSpeak: update your TeamSpeak connection details
 
-  4.2. Core: turn off the Client-database-ID reset
+  4.2. Other: update your logpath, if it was changed
 
-  4.3. Core: change all database-IDs, which are defined:
+  4.3. Core: turn off the Client-database-ID reset
+
+  4.4. Core: change all database-IDs, which are defined:
 
     * servergroup exception (servergroup IDs) and channel exception (channel IDs)
 
