@@ -33,16 +33,24 @@ Check that the `exec` command is **not** listed here. If it stands under disable
 
 After changing this a restart of the webserver is needed!
 
-**4) Using Plesk?**
+**4) WMIC Command registered?
+
+Run the command `wmic CPU GET NAME` in windows command line (cmd.exe).
+You should get shown your CPU model name. Then all is fine here!
+If you get the result `wmic is not recognized as an internal or external command` you'll need to search where the wmic.exe is on your system. Perhaps you'll find it inside `C:\windows\system32\wbem`.
+If you find the right path, you need to set an environment variable for the command `wmic` to the path on your machine. Here a tutorial [how to set an enviroment variable](https://www.computerhope.com/issues/ch000549.htm#1).
+
+
+**5) Using Plesk?**
 Plesk is an web hosting control panel. It brings on board a webserver, PHP, MySQL and much more, what is needed to host webservices.
 If you use this, please choose inside of Plesk Admin-Panel a PHP version which is PHP 5.6 or higher. Google or the Plesk documentation should help you to find the right place where you can define it.
 
-**5) File Permissions**
+**6) File Permissions**
 Check that you have set the needed file permissions to the whole ranksystem folder on your webspace. It is necessary the webuser have permissions to access that folder and all files which are inside (recursive!).
 
 Important is also, that this webuser has also create & write permissions to the folders `avatars`, `tsicons`, `update` and `logs`!
 
-**6) Still not running / having problems?**
+**7) Still not running / having problems?**
 If that steps before are all not helpful and you still have problems to run the Ranksystem, please do the following to get a debug output:
 1) Go to file `jobs\bot.php` and comment the line 6 out
 >error_reporting(0);
