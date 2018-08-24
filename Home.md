@@ -12,7 +12,7 @@ This Wiki is for answering the most frequently asked questions (FAQ).
 ### Index
 
 - [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---what-does-this-mean)
-- [## Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---why-is-there-no-option-to-disable-it)
+- [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---why-is-there-no-option-to-disable-it)
 - [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#verify-process---how-is-it-working)
 - [Bot is not starting - Windows](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#bot-is-not-starting---windows)
 - [Changed TeamSpeak Host / Server - Mitigation old Ranksystem](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#changed-teamspeak-host--server---mitigation-old-ranksystem)
