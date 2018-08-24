@@ -46,7 +46,7 @@ This file will not be touched due an update, so you have to define it once a tim
 
 ## Verify process - How is it working? ###
 
-On the statistics site, you will be verified with the TeamSpeak Server to see the full of your own statistics (stats/mystats.php). For privacy reasons not all of them are directly public.
+On the statistics site, you will be verified with the TeamSpeak Server to see the full of your own statistics (stats/my_stats.php). For privacy reasons not all of them are directly public.
 
 ### How is it working?
 It uses your client IP address from the website and try to match this IP address with a user on the TeamSpeak 3 server. With that process the most (perhaps ~98%) of all user, which are on the TS3 server online, could be matched.
