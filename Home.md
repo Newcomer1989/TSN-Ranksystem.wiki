@@ -1,4 +1,6 @@
-# TSN Ranksystem Wiki
+# FAQ
+
+## What is this FAQ
 
 The official documentation how to install the Ranksystem you will find here (for [Linux](http://ts-n.net/ranksystem.php#install), for [Windows](http://ts-n.net/ranksystem.php#installwin))
 
@@ -6,9 +8,8 @@ A documentation for the single parameter/functions you will find inside the webi
 
 This Wiki is for answering the most frequently asked questions (FAQ).
 
-## FAQ
 
-### Automatically update function - What does this mean?
+## Automatically update function - What does this mean?
 
 The Ranksytem updates itself fully automatic.
 
@@ -25,7 +26,7 @@ To check all was updated well, you should check the ranksystem.log file.
 Due the update process there will be also created a backup of the database. If something goes wrong, it is possible to restore this (a tutorial for that case will follow).
 
 
-### Automatically update function - Why is there no option to disable it?
+## Automatically update function - Why is there no option to disable it?
 
 We see much user of the Ranksystem are using an old version. A few of them are still on the early beta version. This versions are outdated for a long time. In most cases it is only for lazy reasons.
 
@@ -34,7 +35,7 @@ With the automatically update we can be sure all of our "customer" are on the sa
 Also it is possible to fix much faster bugs, which increases also the security.
 
 
-### Multiple PHP versions - How to set the PHP version?
+## Multiple PHP versions - How to set the PHP version?
 
 There is a file `other/phpcommand.php`. Inside this you can define the place where your PHP is installed.
 
@@ -43,12 +44,23 @@ Examples how to set the PHP are inside the files (for Linux and for Windows).
 This file will not be touched due an update, so you have to define it once a time.
 
 
-### Bot is not starting - Windows ###
+## Verify process - How is it working? ###
+
+On the statistics site, you will be verified with the TeamSpeak Server to see the full of your own statistics (stats/mystats.php). For privacy reasons not all of them are directly public.
+
+### How is it working?
+It uses your client IP address from the website and try to match this IP address with a user on the TeamSpeak 3 server. With that process the most (perhaps ~98%) of all user, which are on the TS3 server online, could be matched.
+
+For all other cases, it checks also:
+- **Multiple Clients**: If the TS3 server has multiple user with the same IP address online, you will need to register which of them you are. You will get a list of all matched user (with that IP address) and have to choose yourself of if to get a token, with that you can verify yourself to the Ranksystem.
+- **Not matched/found**: If the IP address couldn't be found on the TS3 server, you will need to register yourself. For this you will need to got the (previously defined) verification channel. You will be able to choose out of a list of all user, which are inside the verification channel to get a token, with that you can verify yourself to the Ranksystem.
+
+## Bot is not starting - Windows
 
 Have a look on this [extra site](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/Bot-not-starting---Windows)
 
 
-### Ranksystem deletes user (shown in log entry)?
+## Ranksystem deletes user (shown in log entry)?
 
 Example:
 `2017-12-23 23:10:29.593098   NOTICE      2 clients were deleted out of the Ranksystem database, because they were no longer existing in the TeamSpeak database.`
@@ -67,7 +79,7 @@ There you will find the option:
 If I remember it right the default value are 30 days and TeamSpeak also ignore all values under 30.
 
 
-### Changed TeamSpeak Host / Server - Mitigation old Ranksystem
+## Changed TeamSpeak Host / Server - Mitigation old Ranksystem
 
 1. Export old Ranksystem database and import this on new database server (if changed, otherwise obsolete)
 
