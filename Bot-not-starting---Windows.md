@@ -17,9 +17,9 @@ Output should looks like this (perhaps with an other version for sure):
 > Zend Engine v3.0.0, Copyright (c) 1998-2016 Zend Technologies
 
 **2) COM Extension enabled?**
-Have a look into your php.ini file. There you need to find a section extensions.
+Have a look into your php.ini file. There you should find a section extensions.
 
-There you need to activate the following line. It is necessary you will find this line inside the php.ini and is has **not** at beginning of the line an `;` or `#`
+You need to activate the following line. It is necessary entry is has **not** an `;` or `#` at the beginning of the line.
 
 > extension=php_com_dotnet.dll
 
