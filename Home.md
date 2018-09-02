@@ -77,11 +77,11 @@ Example:
 
 The Ranksystem do not touch (delete) any user on your TS3 server!
 
-The Ranksystem only synchronize the TS3 database with the Ranksystem database. That means user, which are deleted on the TS3 server, will also be deleted out of the Ranksystem database.
+The Ranksystem only synchronize the TS3 database with the Ranksystem database. That means user, which were deleted on the TS3 server, will also be deleted out of the Ranksystem database.
 
 The shown interval (webinterface/core) means only the interval how often the Ranksystem check "there are something to delete". This is **not** the interval after how much time an user gets deleted from the TS3 server. 
 
-If user were deleted from your TeamSpeak server, it was manually or by the TeamSpeak server himself.
+If user were deleted from your TeamSpeak server, it was manually or by the TeamSpeak server itself.
 To change the time after which user should be deleted out of the TS3 server you have to edit the ts3server.ini (should be found in the root directory of your TS3 server installation).
 There you will find the option:
 `dbclientkeepdays=30`
