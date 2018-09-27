@@ -4,7 +4,7 @@ If you have any trouble to run the Ranksystem with Windows machines, please foll
 
 Run the command `php -v` in windows command line (cmd.exe). If you get no result, you'll have to find out where you have installed PHP on your machine.
 
-Fill out the full path to the php.exe into the file `other/phpcommand.php`. Examples are already inside. Be aware to escape blanks. Also take care, that inside the phpcommand.php is only one line active. Uncomment or delete all other entries!
+Fill out the full path to the php.exe into the file `other/phpcommand.php`. Examples are already inside. Be aware to escape blanks. Also take care, that inside the phpcommand.php is only one line active. Uncomment or delete all other entries! **On Windows you need to define the full path to the php.exe with single quotes; Do not use double quotes!**
 
 You can test this path also before on the windows command line (cmd.exe) with the `-v` parameter to get the version... example:
 
