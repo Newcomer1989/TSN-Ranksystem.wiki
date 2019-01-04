@@ -44,7 +44,7 @@ Now the following folders and files in the tsn-ranksystem folder need the follow
 
 change to the folder once and then (assuming it is the stable release)
 
-`chmod 777 tsicons/ avatars/ logs/ update/ other/dbconfig. php -Rf`
+`chmod 777 tsicons/ avatars/ logs/ update/ other/dbconfig -Rf`
 
 Now you have to create a database user in your Mariadb and of course a database that the user can access.
 
@@ -52,7 +52,7 @@ Once you've done that, you can go to your homepage
 
 YourHp.de/tsn-ranksystem/install.php
 
-Here you will be guided through, should something else be wrong or missing know that the ranksystem will point to it, if everything runs correctly you are finished after that and you can use the ranksystem.
+Here you will be guided through, should something else be wrong or missing, know that the ranksystem will point to it, if everything runs correctly you are finished after that and you can use the ranksystem.
 ***
 **Hints:**
 ***
