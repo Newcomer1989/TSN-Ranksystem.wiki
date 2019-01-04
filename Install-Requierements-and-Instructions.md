@@ -9,9 +9,10 @@
 
 `apt-get install apache2`
 
-`apt-get install php7.0-zip libapache2-mod-php7.0 php7.0-curl php7.0-xml php7.0-mysql php7.0-common php7.0-ssh2`
+`apt-get install php7.2-zip libapache2-mod-php7.2 php7.2-curl php7.2-xml php7.2-mysql php7.2-common php7.2-ssh2`
 
 `apt-get install phpmyadmin` (if needed / if you want it / Personally, I think it's a very useful tool for beginners.)
+
 ***
 **If you finished with that and you're using the standart webuser from debian9:**
 ***
