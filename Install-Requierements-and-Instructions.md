@@ -9,7 +9,7 @@
 
 `apt-get install apache2`
 
-`apt-get install php7.2-zip libapache2-mod-php7.2 php7.2-curl php7.2-xml php7.2-mysql php7.2-common php7.2-ssh2`
+`apt-get install php-zip libapache2-mod-php php-curl php-xml php-mysql php-common php-ssh2`
 
 `apt-get install phpmyadmin` (if needed / if you want it / Personally, I think it's a very useful tool for beginners.)
 
