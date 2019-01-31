@@ -1,6 +1,11 @@
-If you have any trouble to run the Ranksystem with Windows machines, please follow these steps, before you open an Issue. 99 % should be done with this, if you take care.
+# Checklist for Windows
 
-**1) PHP Installationpath**
+If you have any trouble to run the Ranksystem with Windows machines, please follow these steps, before you open an Issue.
+99 % of the problems should be solved with this. Please take your time. Read and check carefully!
+
+***
+
+### 1) PHP Installationpath
 
 Run the command `php -v` in windows command line (cmd.exe). If you get no result, you'll have to find out where you have installed PHP on your machine.
 
@@ -16,7 +21,9 @@ Output should looks like this (perhaps with an other version for sure):
 > Copyright (c) 1997-2016 The PHP Group
 > Zend Engine v3.0.0, Copyright (c) 1998-2016 Zend Technologies
 
-**2) COM Extension enabled?**
+***
+
+### 2) COM Extension enabled?
 Have a look into your php.ini file. There you should find a section extensions.
 
 You need to activate the following line. It is necessary entry is has **not** an `;` or `#` at the beginning of the line.
@@ -27,7 +34,9 @@ Also be sure, you the php_com_dotnet.dll exists inside the `ext` folder inside y
 
 After changing this a restart of the webserver is needed!
 
-**3) Exec Command is allowed?**
+***
+
+### 3) Exec Command is allowed?
 
 Also inside your php.ini file you should find something like
 
@@ -37,7 +46,9 @@ Check that the `exec` command is **not** listed here. If it stands under disable
 
 After changing this a restart of the webserver is needed!
 
-**4) WMIC Command registered?**
+***
+
+### 4) WMIC Command registered?
 
 Run the command `wmic CPU GET NAME` in windows command line (cmd.exe).
 
@@ -47,19 +58,25 @@ If you get the result `wmic is not recognized as an internal or external command
 
 If you find the right path, you need to set an environment variable for the command `wmic` to the path on your machine. Here a tutorial [how to set an enviroment variable](https://www.computerhope.com/issues/ch000549.htm#1).
 
-**5) Using Plesk?**
+***
+
+### 5) Using Plesk?
 
 Plesk is an web hosting control panel. It brings on board a webserver, PHP, MySQL and much more, what is needed to host webservices.
 
 If you use this, please choose inside of Plesk Admin-Panel a PHP version which is PHP 5.6 or higher. Google or the Plesk documentation should help you to find the right place where you can define it.
 
-**6) File Permissions**
+***
+
+### 6) File Permissions
 
 Check that you have set the needed file permissions to the whole ranksystem folder on your webspace. It is necessary the webuser have permissions to access that folder and all files which are inside (recursive!).
 
 Important is also, that this webuser has also create & write permissions to the folders `avatars`, `tsicons`, `update` and `logs`!
 
-**7) Still not running / having problems?**
+***
+
+### 7) Still not running / having problems?
 
 If that steps before are all not helpful and you still have problems to run the Ranksystem, please do the following to get a debug output:
 1) Go to file `jobs\bot.php` and comment the line 6 out
