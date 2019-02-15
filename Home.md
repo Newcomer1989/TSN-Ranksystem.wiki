@@ -67,7 +67,7 @@ For all other cases, it checks also:
 
 ## Bot is not starting - Windows
 
-Have a look on this [extra site](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/Bot-not-starting---Windows)
+Have a look on this [extra site](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/Windows---Checklist---Bot-not-starting)
 
 
 ## Ranksystem deletes user (shown in log entry)?
