@@ -44,7 +44,7 @@ Now the following folders and files in the tsn-ranksystem folder need the follow
 
 change to the folder once and then (assuming it is the stable release)
 
-`chmod 777 tsicons/ avatars/ logs/ update/ other/dbconfig -Rf`
+`chmod 777 tsicons/ avatars/ logs/ update/ other/dbconfig.php -Rf`
 
 Now you have to create a database user in your Mariadb and of course a database that the user can access.
 
