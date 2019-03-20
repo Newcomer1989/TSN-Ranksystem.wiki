@@ -2,7 +2,7 @@
 
 ## What is this FAQ?
 
-The official documentation how to install the Ranksystem you will find here (for [Linux](http://ts-n.net/ranksystem.php#install), for [Windows](http://ts-n.net/ranksystem.php#installwin))
+The official documentation how to install the Ranksystem you will find here (for [Linux](https://ts-ranksystem.com/#linux), for [Windows](http://ts-ranksystem.com/#windows))
 
 A documentation for the single parameter/functions you will find inside the webinterface of the Ranksystem.
 
