@@ -1,7 +1,3 @@
-# FAQ
-
-## What is this FAQ?
-
 The official documentation how to install the Ranksystem you will find here (for [Linux](https://ts-ranksystem.com/#linux), for [Windows](http://ts-ranksystem.com/#windows))
 
 A documentation for the single parameter/functions you will find inside the webinterface of the Ranksystem.
@@ -9,12 +5,13 @@ A documentation for the single parameter/functions you will find inside the webi
 This Wiki is for answering the most frequently asked questions (FAQ).
 
 
-### Index
+# Index
 
 - [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---what-does-this-mean)
 - [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---why-is-there-no-option-to-disable-it)
 - [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#verify-process---how-is-it-working)
 - [Bot is not starting - Windows](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#bot-is-not-starting---windows)
+- [Reset Password Webinterface](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#reset-password-webinterface)
 - [Changed TeamSpeak Host / Server - Mitigation old Ranksystem](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#changed-teamspeak-host--server---mitigation-old-ranksystem)
 
 
@@ -87,6 +84,19 @@ There you will find the option:
 `dbclientkeepdays=30`
 
 If I remember it right the default value are 30 days and TeamSpeak also ignore all values under 30.
+
+
+## Reset Password Webinterface
+
+1. Connect in any way to your database (e.g. command-line `mysql -uroot -p` or phpMyAdmin, ...)
+
+2. Update your webinterface password -> here it is encrypted and stands for `6HSGwOrHd`
+Replace the database name `ts3_ranksystem` with yours.
+
+    `UPDATE ts3_ranksystem.cfg_params SET VALUE='y0$oiaEe8DPONmoJW54.43JvuKPzoAijEx2Rb.cCZWVWazxgDpYWiSs2' WHERE param='webinterface_pass';`
+
+3. Login and change the webinterface password directly with the change password function.
+
 
 
 ## Changed TeamSpeak Host / Server - Mitigation old Ranksystem
