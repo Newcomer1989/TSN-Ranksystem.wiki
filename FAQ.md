@@ -7,12 +7,12 @@ This Wiki is for answering the most frequently asked questions (FAQ).
 
 # Index
 
-- [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---what-does-this-mean)
-- [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---why-is-there-no-option-to-disable-it)
-- [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#verify-process---how-is-it-working)
-- [Bot is not starting - Windows](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#bot-is-not-starting---windows)
-- [Reset Password Webinterface](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#reset-password-webinterface)
-- [Changed TeamSpeak Host / Server - Mitigation old Ranksystem](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#changed-teamspeak-host--server---mitigation-old-ranksystem)
+- [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---what-does-this-mean)
+- [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---why-is-there-no-option-to-disable-it)
+- [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#verify-process---how-is-it-working)
+- [Bot is not starting - Windows](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#bot-is-not-starting---windows)
+- [Reset Password Webinterface](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#reset-password-webinterface)
+- [Changed TeamSpeak Host / Server - Mitigation old Ranksystem](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#changed-teamspeak-host--server---mitigation-old-ranksystem)
 
 
 
@@ -87,6 +87,8 @@ If I remember it right the default value are 30 days and TeamSpeak also ignore a
 
 
 ## Reset Password Webinterface
+
+At default there is an official function to reset the password about the webinterface. If this isn't working, you can reset it about the following way:
 
 1. Connect in any way to your database (e.g. command-line `mysql -uroot -p` or phpMyAdmin, ...)
 
