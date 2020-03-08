@@ -115,12 +115,12 @@ Replace the database name `ts3_ranksystem` with yours.
 
   4.2. Other: update your logpath, if it was changed
 
-  4.3. Core: turn off the Client-database-ID reset
+  4.3. Other: turn off the Client-database-ID reset
 
   4.4. Core: change all database-IDs, which are defined:
 
-    * servergroup exception (servergroup IDs) and channel exception (channel IDs)
+    * Exceptions: servergroup exception (servergroup IDs) and channel exception (channel IDs)
 
-    * rank up definition (servergroup IDs)
+    * Rank: rank up definition (servergroup IDs)
 
-    * boost (servergroup IDs)
+    * Boost: boost definition (servergroup IDs)
