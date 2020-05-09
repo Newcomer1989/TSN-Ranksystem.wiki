@@ -95,7 +95,7 @@ At default there is an official function to reset the password about the webinte
 2. Update your webinterface password -> here it is encrypted and stands for `6HSGwOrHd`
 Replace the database name `ts3_ranksystem` with yours.
 
-    `UPDATE ts3_ranksystem.cfg_params SET VALUE='y0$oiaEe8DPONmoJW54.43JvuKPzoAijEx2Rb.cCZWVWazxgDpYWiSs2' WHERE param='webinterface_pass';`
+    `UPDATE ts3_ranksystem.cfg_params SET VALUE='$2y$10$SB5/kuSkjsRPHIby5dZbiOpnIbDrUstNXRV6lylZ8HzT42W67ZBoW' WHERE param='webinterface_pass';`
 
 3. Login and change the webinterface password directly with the change password function.
 
