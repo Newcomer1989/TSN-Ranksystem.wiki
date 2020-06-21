@@ -1,5 +1,5 @@
 ***
-# This are the requirements:
+### This are the requirements:
 ***
 **Webspace:**
 
@@ -56,7 +56,7 @@ To connect with the TeamSpeak 3 server, we need access to the TS3 ServerQuery in
 - i_ft_file_download_power
 
 ***
-## With these installed packages it should run smoothly on a Debian9(Stretch) system:
+# With these installed packages it should run smoothly on a Debian9(Stretch) system:
 ***
 `apt-get install mariadb-server mariadb-client`
 
@@ -67,7 +67,7 @@ To connect with the TeamSpeak 3 server, we need access to the TS3 ServerQuery in
 `apt-get install phpmyadmin` (if needed / if you want it / Personally, I think it's a very useful tool for beginners.)
 
 ***
-## Downloading the file and using the standart webuser from debian9:
+# Downloading the file and using the standart webuser from debian9:
 ***
 download the latest release.
 
