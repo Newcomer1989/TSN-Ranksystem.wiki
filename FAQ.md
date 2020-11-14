@@ -10,6 +10,7 @@ This Wiki is for answering the most frequently asked questions (FAQ).
 - [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---what-does-this-mean)
 - [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---why-is-there-no-option-to-disable-it)
 - [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#verify-process---how-is-it-working)
+- [Embed the Statistic page with an IFrame](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#embed-the-statistic-page-with-an-iframe)
 - [Bot is not starting - Windows](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#bot-is-not-starting---windows)
 - [Reset Password Ranksystem Webinterface](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#reset-password-ranksystem-webinterface)
 - [Ranksystem Bot does not answer on commands](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#ranksystem-bot-does-not-answer-on-commands)
@@ -52,7 +53,7 @@ Examples how to set the PHP are inside the files (for Linux and for Windows).
 This file will not be touched due an update, so you have to define it once a time.
 
 
-## Verify process - How is it working? ###
+## Verify process - How is it working?
 
 On the statistics site, you will be verified with the TeamSpeak Server to see the full of your own statistics (stats/my_stats.php). For privacy reasons not all of them are directly public.
 
@@ -62,6 +63,22 @@ It uses your client IP address from the website and try to match this IP address
 For all other cases, it checks also:
 - **Multiple Clients**: If the TS3 server has multiple user with the same IP address online, you will need to register which of them you are. You will get a list of all matched user (with that IP address) and have to choose yourself to receive a token. With that you are able to verify yourself to the Ranksystem.
 - **Not matched/found**: If the IP address couldn't be found on the TS3 server, you will need to register yourself. For this you will need to got the (previously defined) verification channel. You will be able to choose out of a list of the user, which are inside the verification channel. Then you will receive a token, with that you can verify yourself to the Ranksystem.
+
+
+## Embed the Statistic page with an IFrame
+
+By default it should be possible to use the Ranksystem over an IFrame without doing anything. Some browser forces special options in the header to be set, it is working well.\
+The following header options can also be set about your web server. In this case you might want the Ranksystem does nothing. Then you need to choose the options to disable it.\
+Here we want to explain how to configure the Ranksystem working secure over an IFrame and also be compatible with the most common browser with the latest version. Ranksystem version 1.3.13 or above is required.
+
+The parameter can be found in the webinterface on the 'Other' page.
+
+**domain-a.com** is the website, where the Ranksystem is reachable.\
+**domain-b.com** is the website, where you want to embed the IFrame.
+
+- Set the "Access-Control-Allow-Origin" to "allow custom URL". Enter in the field below the address of your domain. In the example above "https://domain-b.com"
+- Set the "X-Frame-Options" to "allow custom URL". Enter in the field below the address of your domain. In the example above "https://domain-b.com"
+
 
 ## Bot is not starting - Windows
 
