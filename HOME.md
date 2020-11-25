@@ -1,3 +1,5 @@
+# FAQ
+
 The official documentation how to install the Ranksystem you will find here (for [Linux](https://ts-ranksystem.com/#linux), for [Windows](http://ts-ranksystem.com/#windows))
 
 A documentation for the single parameter/functions you will find inside the webinterface of the Ranksystem.
