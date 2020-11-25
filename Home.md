@@ -8,7 +8,7 @@ This Wiki is for answering the most frequently asked questions (FAQ).
 
 # Index
 
-- [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---what-does-this-mean)
+- [Automatically update function - What does this mean?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki#automatically-update-function---what-does-this-mean)
 - [Automatically update function - Why is there no option to disable it?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#automatically-update-function---why-is-there-no-option-to-disable-it)
 - [Verify process - How is it working?](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#verify-process---how-is-it-working)
 - [Embed the Statistic page with an IFrame](https://github.com/Newcomer1989/TSN-Ranksystem/wiki/FAQ#embed-the-statistic-page-with-an-iframe)
