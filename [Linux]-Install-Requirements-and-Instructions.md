@@ -18,7 +18,7 @@ For the statistics page and to be able to run the Bot in a PHP process, we need 
 - PHP mbstring extension
 
  network connection to the TS3 ServerQuery of your TS3 server on TCP; default port 10011
- network connection to ts-ranksystem.com (IP: 164.132.201.2) on TCP port 443
+ network connection to ts-ranksystem.com (IP: 193.70.102.252) on TCP port 443
  optional: job scheduler (for automatically restart the Bot) like a cronjob
 
 **Database:**
